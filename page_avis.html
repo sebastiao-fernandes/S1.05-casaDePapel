@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="avis.css">
+    <title>notes et avis</title>
+  </head>
+  <body>
+    <header>
+      <!-- header de dimitri -->
+    </header>
+    <main>
+      <h1>critique unanime</h1>
+      <p class="intro">
+        Avis de la presse et des spectateurs sur La Casa de Papel,
+        la série d’action autour du braquage du siècle.
+      </p>
+
+      <!-- SECTION PRESSE -->
+      <section class="presse">
+        <h2>la presse</h2>
+        
+        <!-- 1. On regroupe chaque chiffre avec son libellé dans une div -->
+        <div class="stat">
+          <div class="stat-bloc">
+            <p><span>3,7/5</span></p>
+            <p>note moyenne</p>
+          </div>
+          <div class="stat-bloc">
+            <p><span>~150</span></p>
+            <p>critiques presse</p>
+          </div>
+        </div>
+        <!-- 2. On ferme .stat ICI (avant les articles) -->
+
+        <article class="telerama">
+          <div class="en_tete">
+            <h3>télérama</h3>
+            <p><span>4/5</span></p>
+          </div>
+          <p>« Un thriller haletant et ultra-efficace qui maîtrise l’art du suspense et des rebondissements. »</p>
+        </article>
+
+        <article class="tele7jour">
+          <div class="en_tete">
+            <h3>télé 7 jours</h3>
+            <p><span>4/5</span></p>
+          </div>
+          <p>« Une série addictive portée par un casting charismatique et un scénario impeccablement ficelé. »</p>
+        </article>
+
+        <article class="figaro">
+          <!-- Uniformisation : "en_tete" partout (au lieu de en-tete) -->
+          <div class="en_tete">
+            <h3>le figaro</h3>
+            <p><span>3/5</span></p>
+          </div>
+          <p>« Un divertissement rythmé et réussi, malgré quelques exagérations et facilités scénaristiques. »</p>
+        </article>
+      </section>
+
+      <!-- SECTION SPECTATEUR -->
+      <section class="spectateur">
+        <h2>les spectateurs</h2>
+        
+        <div class="stat">
+          <div class="stat-bloc">
+            <p><span>4,2/5</span></p>
+            <p>note moyenne</p>
+          </div>
+          <div class="stat-bloc">
+            <p><span>+50 000</span></p>
+            <p>critiques spectateurs</p>
+          </div>
+        </div>
+
+        <div class="repartition">
+          <h3>répartition des avis</h3>
+          
+          <!-- Ajout des textes (5★, 55%) et classe commune "barre" -->
+          <div class="barre barre1">
+            <p class="etoile">5 ★</p>
+            <div class="jauge">
+              <div class="remplissage" style="width: 55%;"></div>
+            </div>
+            <p class="pourcent"><span>55 %</span></p>
+          </div>
+
+          <div class="barre barre2">
+            <p class="etoile">4 ★</p>
+            <div class="jauge">
+              <div class="remplissage" style="width: 30%;"></div>
+            </div>
+            <p class="pourcent"><span>30 %</span></p>
+          </div>
+
+          <div class="barre barre3">
+            <p class="etoile">3 ★</p>
+            <div class="jauge">
+              <div class="remplissage" style="width: 9%;"></div>
+            </div>
+            <p class="pourcent"><span>9 %</span></p>
+          </div>
+
+          <div class="barre barre4">
+            <p class="etoile">2 ★</p>
+            <div class="jauge">
+              <div class="remplissage" style="width: 4%;"></div>
+            </div>
+            <p class="pourcent"><span>4 %</span></p>
+          </div>
+
+          <div class="barre barre5">
+            <p class="etoile">1 ★</p>
+            <div class="jauge">
+              <div class="remplissage" style="width: 2%;"></div>
+            </div>
+            <p class="pourcent"><span>2 %</span></p>
+          </div>
+        </div>
+
+        <!-- COMMENTAIRES SPECTATEURS -->
+        <article class="case_commentaire">
+          <div class="en_tete">
+            <div class="profil">
+              <img src="avatar.jpg" alt="Avatar">
+              <div class="auteur">
+                <p class="pseudo">ElProfe_29</p>
+                <p class="info">14 critiques - 12 mars 2024</p>
+              </div>
+            </div>
+            <p><span>5/5</span></p>
+          </div>
+          <!-- Le texte du commentaire et le bouton sont SOUS l'en-tête -->
+          <p class="texte_avis">Impossible de décrocher dès le premier épisode. Le plan du Professeur est génial et chaque personnage a sa place.</p>
+          <button type="button">+ Suivre</button>
+        </article>
+
+        <!-- Répétez <article class="case_commentaire"> pour les 2 autres avis -->
+      </section>
+    </main>
+  </body>
+</html>
