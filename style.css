@@ -1,0 +1,974 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #141414;
+    color: #ffffff;
+    font-family: "Montserrat", Arial, sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* =========================================================
+   HEADER COMMUN
+   ========================================================= */
+header {
+    height: 68px;
+    background-color: #e50914;
+}
+
+header > div {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0 24px;
+}
+
+header img {
+    display: block;
+    width: 120px;
+    height: auto;
+    margin-right: 40px;
+}
+
+header h2 {
+    flex: 1;
+    margin: 0;
+    color: #ffffff;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+}
+
+header h2:hover {
+    text-decoration: underline;
+    text-decoration-color: #ffffff;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+/* =========================================================
+   1. ACCUEIL (acceuil.html)
+   ========================================================= */
+.contenu {
+    width: 920px;
+    max-width: 92%;
+    margin: 0 auto;
+}
+
+#haut {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    display: flex;
+    align-items: flex-end;
+    padding: 40px 0 24px;
+    background-image: linear-gradient(
+        to top,
+        #141414 0%,
+        rgba(20, 20, 20, 0.85) 15%,
+        rgba(20, 20, 20, 0.35) 35%,
+        rgba(20, 20, 20, 0.35) 100%
+    ), url("images/accueil-banniere.png");
+    background-size: contain;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+
+#haut .contenu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#haut h1 {
+    margin-bottom: 10px;
+    font-family: "Oswald", sans-serif;
+    font-size: 56px;
+    line-height: 1.1;
+}
+
+#haut h3 {
+    max-width: 600px;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+#haut p {
+    margin-bottom: 14px;
+    font-size: 11px;
+    color: #bbbbbb;
+}
+
+#haut button,
+main.contenu .btn {
+    display: inline-block;
+    padding: 10px 21px;
+    border: 1px solid transparent;
+    background-color: #e50914;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#haut button::before,
+main.contenu .btn::before {
+    content: "▸ ";
+}
+
+#haut button:hover,
+main.contenu .btn:hover {
+    background-color: #141414;
+    border-color: #e50914;
+}
+
+main.contenu section {
+    padding: 40px 0;
+    border-bottom: 1px solid #292929;
+}
+
+main.contenu h2 {
+    margin-bottom: 24px;
+    font-family: "Oswald", sans-serif;
+    font-size: 28px;
+    text-transform: uppercase;
+}
+
+main.contenu h2::before {
+    content: "";
+    display: block;
+    width: 27px;
+    height: 2px;
+    margin-bottom: 14px;
+    background-color: #e50914;
+}
+
+main.contenu p {
+    font-size: 14px;
+    color: #dddddd;
+}
+
+main.contenu img {
+    display: block;
+    width: 100%;
+    background-color: #202020;
+}
+
+main.contenu figcaption {
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.serie-corps {
+    display: flex;
+    gap: 30px;
+}
+
+.serie-corps img {
+    width: 220px;
+    height: 330px;
+    object-fit: cover;
+}
+
+.serie-texte {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.annonce img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.liste {
+    display: grid;
+    gap: 20px;
+}
+
+.personnages .liste {
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.suggestions .liste {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.liste img {
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+}
+
+.liste img:hover {
+    transform: scale(1.03);
+}
+
+.prix-ligne {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.annee {
+    font-family: "Oswald", sans-serif;
+    font-size: 40px;
+    color: #e50914;
+}
+
+.prix-ligne strong {
+    display: block;
+    font-size: 13px;
+}
+
+.prix-ligne small {
+    color: #999999;
+    font-size: 11px;
+}
+
+.saisons-corps {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.saisons-texte {
+    flex: 1;
+}
+
+.saisons-texte p {
+    margin-bottom: 16px;
+    color: #ffffff;
+    font-size: 13px;
+}
+
+.saisons-corps figure {
+    width: 60%;
+}
+
+.saisons-corps img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 30px 0;
+    background-color: #0b0b0d;
+    border-top: 3px solid #e50914;
+}
+
+footer h2 {
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+
+footer p {
+    max-width: 700px;
+    font-size: 13px;
+    color: #999999;
+}
+
+/* =========================================================
+   2. PAGE AVIS (page_avis.html)
+   ========================================================= */
+body.page-avis {
+    background-color: #121212;
+}
+
+.page-avis main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.page-avis main h1 {
+    color: #e50914;
+    text-transform: uppercase;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.page-avis .intro {
+    color: #cccccc;
+    font-size: 14px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #333333;
+    margin-bottom: 40px;
+}
+
+.page-avis main h2 {
+    text-transform: uppercase;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.page-avis .stat {
+    display: flex;
+    gap: 150px;
+    margin-bottom: 35px;
+}
+
+.page-avis .stat-bloc span {
+    color: #e50914;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.page-avis .stat-bloc p:last-child {
+    color: #888888;
+    font-size: 13px;
+    text-transform: capitalize;
+}
+
+.page-avis .presse article,
+.page-avis .case_commentaire {
+    padding: 20px 24px;
+    border: 1px solid transparent;
+    border-left: 2px solid transparent;
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.page-avis .presse article {
+    margin-bottom: 15px;
+}
+
+.page-avis .case_commentaire {
+    margin-bottom: 30px;
+}
+
+.page-avis .presse article:hover,
+.page-avis .case_commentaire:hover {
+    background-color: #181818;
+    border-color: #2a2a2a;
+    border-left: 2px solid #e50914;
+    box-shadow: 0 0 18px rgba(229, 9, 20, 0.35);
+}
+
+.page-avis .en_tete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.page-avis .en_tete h3 {
+    text-transform: capitalize;
+    font-size: 16px;
+}
+
+.page-avis .en_tete span {
+    color: #e50914;
+    font-weight: bold;
+}
+
+.page-avis article p {
+    color: #cccccc;
+    font-size: 14px;
+}
+
+.page-avis .spectateur {
+    margin-top: 60px;
+}
+
+.page-avis .repartition {
+    margin-bottom: 40px;
+}
+
+.page-avis .repartition h3 {
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.page-avis .barre {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.page-avis .etoile {
+    width: 35px;
+}
+
+.page-avis .jauge {
+    flex: 1;
+    height: 6px;
+    background-color: #2a2a2a;
+}
+
+.page-avis .remplissage {
+    height: 100%;
+    background-color: #e50914;
+}
+
+.page-avis .pourcent {
+    width: 40px;
+    text-align: right;
+    color: #888888;
+}
+
+.page-avis .profil {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.page-avis .profil img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #555555;
+    object-fit: cover;
+}
+
+.page-avis .auteur .pseudo {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.page-avis .auteur .info {
+    color: #888888;
+    font-size: 12px;
+}
+
+.page-avis main button {
+    margin-top: 12px;
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #555555;
+    padding: 5px 14px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.page-avis main button:hover {
+    border-color: #e50914;
+}
+
+@media (max-width: 600px) {
+    .page-avis main h1 {
+        font-size: 22px;
+    }
+
+    .page-avis .stat {
+        gap: 50px;
+    }
+}
+
+/* =========================================================
+   3. TOUTES LES SAISONS (toutesaisons.html)
+   ========================================================= */
+.liste-saisons {
+    width: 920px;
+    max-width: calc(100% - 48px);
+    margin: 32px auto 80px;
+}
+
+.liste-saisons > h1 {
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e50914;
+    color: #e50914;
+    font-family: "Oswald", Impact, sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.liste-saisons article {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 24px 18px 16px;
+    border: 1px solid transparent;
+    border-bottom-color: #292929;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.liste-saisons article > img {
+    display: block;
+    flex: 0 0 153px;
+    width: 153px;
+    height: 230px;
+    object-fit: cover;
+}
+
+.liste-saisons article > div {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    min-width: 0;
+}
+
+.liste-saisons article h2 {
+    margin: 0 0 2px;
+    color: #ffffff;
+    font-family: "Oswald", Impact, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.liste-saisons article p {
+    margin: 0;
+    color: #dddddd;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+.liste-saisons article > div > p:first-of-type {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.liste-saisons article > div > p:nth-of-type(2) {
+    color: #999999;
+}
+
+.liste-saisons article a {
+    display: inline-block;
+    padding: 10px 21px;
+    border: 1px solid transparent;
+    background-color: #e50914;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s, border-color 0.2s;
+    cursor: pointer;
+}
+
+.liste-saisons article a:hover {
+    background-color: #141414;
+    border-color: #e50914;
+}
+
+.liste-saisons article:hover {
+    background-color: #202020;
+    border-color: #383838;
+}
+
+/* =========================================================
+   4. SAISONS DÉTAILLÉES (saison_1.html à saison_5.html)
+   ========================================================= */
+main#saison-detail {
+    width: 84%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 30px 0 72px;
+    color: #f5f5f5;
+}
+
+main#saison-detail .season-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 4%;
+}
+
+main#saison-detail .poster {
+    display: block;
+    flex: 0 0 25%;
+    width: 25%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    object-position: center;
+}
+
+main#saison-detail .season-copy {
+    flex: 1;
+    min-width: 0;
+    padding-top: 0;
+}
+
+main#saison-detail h1,
+main#saison-detail h2,
+main#saison-detail .episode h3 {
+    font-family: "Oswald", Impact, sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+main#saison-detail h1 {
+    margin: -5px 0 8px;
+    font-size: 44px;
+    line-height: 1;
+}
+
+main#saison-detail .meta,
+main#saison-detail .rating,
+main#saison-detail .director,
+main#saison-detail .synopsis {
+    margin: 0 0 9px;
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+main#saison-detail .meta {
+    font-weight: 700;
+}
+
+main#saison-detail .meta span {
+    margin: 0 3px;
+}
+
+main#saison-detail .rating,
+main#saison-detail .director {
+    color: #999999;
+}
+
+main#saison-detail .synopsis {
+    margin-top: 10px;
+    margin-bottom: 14px;
+    max-width: 720px;
+}
+
+main#saison-detail .button {
+    display: inline-flex;
+    min-height: 26px;
+    padding: 0 12px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #eeeeee;
+    background: transparent;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+main#saison-detail .button-primary {
+    min-height: 26px;
+    border-color: #e50914;
+    background: #e50914;
+}
+
+main#saison-detail .button-primary:hover {
+    border-color: #e50914;
+    background: #141414;
+    color: #ffffff;
+}
+
+main#saison-detail .content-section {
+    margin-top: 38px;
+}
+
+main#saison-detail .content-section + .content-section {
+    margin-top: 32px;
+}
+
+main#saison-detail .content-section h2 {
+    position: relative;
+    margin: 0 0 10px;
+    padding-top: 13px;
+    font-size: 24px;
+    line-height: 1.15;
+}
+
+main#saison-detail .content-section h2::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 30px;
+    height: 3px;
+    background: #e50914;
+    content: "";
+}
+
+main#saison-detail .featured-video,
+main#saison-detail .thumbnail {
+    position: relative;
+    display: block;
+    overflow: hidden;
+}
+
+main#saison-detail .featured-video > img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+main#saison-detail .play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding-left: 3px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.65);
+    color: #ffffff;
+    font-size: 19px;
+    transform: translate(-50%, -50%);
+}
+
+main#saison-detail .featured-video .play-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 22px;
+}
+
+main#saison-detail .video-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 14px;
+}
+
+main#saison-detail .video-card {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+main#saison-detail .video-card > span:last-child {
+    display: block;
+    margin-top: 5px;
+}
+
+main#saison-detail .thumbnail img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+main#saison-detail .thumbnail .play-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+}
+
+main#saison-detail .photo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+main#saison-detail .photo-grid img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.45 / 1;
+    object-fit: cover;
+}
+
+main#saison-detail .photo-grid img:hover,
+main#saison-detail .cast-card img:hover {
+    outline: 2px solid #e50914;
+}
+
+main#saison-detail .cast-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+}
+
+main#saison-detail .cast-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 0.72 / 1;
+    object-fit: cover;
+}
+
+main#saison-detail .cast-card h3 {
+    margin: 8px 0 2px;
+    font-size: 13px;
+}
+
+main#saison-detail .cast-card p {
+    margin: 0;
+    color: #999999;
+    font-size: 12px;
+}
+
+main#saison-detail .episode-list {
+    border-bottom: 1px solid #292929;
+}
+
+main#saison-detail .episode {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 0 0 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #292929;
+}
+
+main#saison-detail .episode:last-child {
+    margin-bottom: 0;
+}
+
+main#saison-detail .episode > img {
+    flex: 0 0 21%;
+    width: 21%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+main#saison-detail .episode-copy {
+    padding-top: 2px;
+}
+
+main#saison-detail .episode h3 {
+    margin: 0 0 7px;
+    font-size: 15px;
+}
+
+main#saison-detail .episode h3 span {
+    color: #999999;
+}
+
+main#saison-detail .episode p {
+    margin: 0 0 8px;
+    color: #999999;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+main#saison-detail .content-section.reviews {
+    margin-top: 38px;
+}
+
+main#saison-detail .review-score {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin: 0;
+}
+
+main#saison-detail .review-score strong {
+    color: #e50914;
+    font-family: "Oswald", Impact, sans-serif;
+    font-weight: 600;
+    font-size: 38px;
+}
+
+main#saison-detail .review-score span {
+    color: #999999;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    main#saison-detail {
+        width: 90%;
+        padding-top: 28px;
+    }
+
+    main#saison-detail .season-info {
+        gap: 5%;
+    }
+
+    main#saison-detail .poster {
+        flex-basis: 30%;
+        width: 30%;
+    }
+
+    main#saison-detail h1 {
+        margin-top: 0;
+        font-size: 28px;
+    }
+
+    main#saison-detail .meta,
+    main#saison-detail .rating,
+    main#saison-detail .director,
+    main#saison-detail .synopsis {
+        font-size: 9px;
+    }
+
+    main#saison-detail .synopsis {
+        line-height: 1.4;
+    }
+
+    main#saison-detail .button {
+        min-height: 30px;
+        padding: 0 10px;
+        font-size: 10px;
+    }
+
+    main#saison-detail .video-grid,
+    main#saison-detail .photo-grid {
+        gap: 8px;
+    }
+
+    main#saison-detail .video-card {
+        font-size: 9px;
+    }
+
+    main#saison-detail .cast-grid {
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 14px;
+    }
+
+    main#saison-detail .cast-card h3 {
+        font-size: 11px;
+    }
+
+    main#saison-detail .cast-card p {
+        font-size: 10px;
+    }
+
+    main#saison-detail .episode {
+        gap: 12px;
+    }
+
+    main#saison-detail .episode > img {
+        flex-basis: 28%;
+        width: 28%;
+    }
+
+    main#saison-detail .episode-copy {
+        flex: 1;
+    }
+}
+
+@media (max-width: 380px) {
+    main#saison-detail .season-info {
+        gap: 12px;
+    }
+
+    main#saison-detail .poster {
+        flex-basis: 29%;
+        width: 29%;
+    }
+
+    main#saison-detail .video-grid,
+    main#saison-detail .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main#saison-detail .episode > img {
+        flex-basis: 32%;
+        width: 32%;
+    }
+}

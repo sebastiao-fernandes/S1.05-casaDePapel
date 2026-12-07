@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="fr">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="avis.css">
-    <title>notes et avis</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>La Casa de Papel - Notes et avis</title>
   </head>
-  <body>
+  <body class="page-avis">
     <header>
         <div>
-            <img src="images/logo.png"Logo de la série width="100">
-            <h2>ACCUEIL</h2>
-            <h2>SAISONS</h2>
-            <h2>CRITIQUES</h2> 
+            <img src="images/logo.png" alt="Logo de la série" width="100">
+            <h2><a href="acceuil.html">ACCUEIL</a></h2>
+            <h2><a href="toutesaisons.html">SAISONS</a></h2>
+            <h2><a href="page_avis.html">CRITIQUES</a></h2>
         </div>
     </header>
     <main>
@@ -22,11 +22,9 @@
         la série d’action autour du braquage du siècle.
       </p>
 
-      <!-- SECTION PRESSE -->
       <section class="presse">
         <h2>la presse</h2>
-        
-        <!-- 1. On regroupe chaque chiffre avec son libellé dans une div -->
+
         <div class="stat">
           <div class="stat-bloc">
             <p><span>3,7/5</span></p>
@@ -37,7 +35,6 @@
             <p>critiques presse</p>
           </div>
         </div>
-        <!-- 2. On ferme .stat ICI (avant les articles) -->
 
         <article class="telerama">
           <div class="en_tete">
@@ -56,7 +53,6 @@
         </article>
 
         <article class="figaro">
-          <!-- Uniformisation : "en_tete" partout (au lieu de en-tete) -->
           <div class="en_tete">
             <h3>le figaro</h3>
             <p><span>3/5</span></p>
@@ -65,10 +61,9 @@
         </article>
       </section>
 
-      <!-- SECTION SPECTATEUR -->
       <section class="spectateur">
         <h2>les spectateurs</h2>
-        
+
         <div class="stat">
           <div class="stat-bloc">
             <p><span>4,2/5</span></p>
@@ -82,8 +77,7 @@
 
         <div class="repartition">
           <h3>répartition des avis</h3>
-          
-          <!-- Ajout des textes (5★, 55%) et classe commune "barre" -->
+
           <div class="barre barre1">
             <p class="etoile">5 ★</p>
             <div class="jauge">
@@ -125,11 +119,10 @@
           </div>
         </div>
 
-                <!-- COMMENTAIRE 1 (Déjà présent) -->
         <article class="case_commentaire">
           <div class="en_tete">
             <div class="profil">
-              <img src="profil_professeur.jpg" alt="Avatar de ElProfe_29">
+              <img src="images/avatar-elprofe-29.png" alt="Avatar de ElProfe_29">
               <div class="auteur">
                 <p class="pseudo">ElProfe_29</p>
                 <p class="info">14 critiques - 12 mars 2024</p>
@@ -141,11 +134,10 @@
           <button type="button">+ Suivre</button>
         </article>
 
-        <!-- COMMENTAIRE 2 (De la maquette) -->
         <article class="case_commentaire">
           <div class="en_tete">
             <div class="profil">
-              <img src="profil_naerobi.jpg" alt="Avatar de Nairobi_forever">
+              <img src="images/avatar-nairobi-forever.png" alt="Avatar de Nairobi_forever">
               <div class="auteur">
                 <p class="pseudo">Nairobi_forever</p>
                 <p class="info">27 critiques - 3 février 2024</p>
@@ -157,11 +149,10 @@
           <button type="button">+ Suivre</button>
         </article>
 
-        <!-- COMMENTAIRE 3 (De la maquette) -->
         <article class="case_commentaire">
           <div class="en_tete">
             <div class="profil">
-              <img src="profil_serie.jpg" alt="Avatar de SerieAddict22">
+              <img src="images/avatar-serieaddict22.png" alt="Avatar de SerieAddict22">
               <div class="auteur">
                 <p class="pseudo">SerieAddict22</p>
                 <p class="info">65 critiques - 19 janvier 2024</p>
@@ -173,11 +164,10 @@
           <button type="button">+ Suivre</button>
         </article>
 
-        <!-- COMMENTAIRE 4 (Bonus) -->
         <article class="case_commentaire">
           <div class="en_tete">
             <div class="profil">
-              <img src="profil_berlin.jpg" alt="Avatar de Berlin_Fan">
+              <img src="images/avatar-elprofe-29.png" alt="Avatar de Berlin_Fan">
               <div class="auteur">
                 <p class="pseudo">Berlin_Fan</p>
                 <p class="info">8 critiques - 5 janvier 2024</p>
@@ -189,11 +179,10 @@
           <button type="button">+ Suivre</button>
         </article>
 
-        <!-- COMMENTAIRE 5 (Bonus) -->
         <article class="case_commentaire">
           <div class="en_tete">
             <div class="profil">
-              <img src="profil_tokyo.jpeg" alt="Avatar de TokyoDrift">
+              <img src="images/avatar-serieaddict22.png" alt="Avatar de TokyoDrift">
               <div class="auteur">
                 <p class="pseudo">TokyoDrift</p>
                 <p class="info">42 critiques - 28 décembre 2023</p>
@@ -204,9 +193,6 @@
           <p class="texte_avis">Beaucoup de tension du début à la fin. Certains choix des personnages m'ont agacé mais on dévore les épisodes.</p>
           <button type="button">+ Suivre</button>
         </article>
-
-
-        <!-- Répétez <article class="case_commentaire"> pour les 2 autres avis -->
       </section>
     </main>
   </body>
