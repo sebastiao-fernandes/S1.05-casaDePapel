@@ -1,5 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap");
 
+/* PROPRIETES GLOBALES */
+
 * {
     margin: 0;
     padding: 0;
@@ -18,9 +20,7 @@ a {
     text-decoration: none;
 }
 
-/* =========================================================
-   HEADER COMMUN
-   ========================================================= */
+/* HEADER */
 header {
     height: 68px;
     background-color: #e50914;
@@ -59,9 +59,7 @@ header h2:hover {
     text-underline-offset: 6px;
 }
 
-/* =========================================================
-   1. ACCUEIL (acceuil.html)
-   ========================================================= */
+/* ACCUEIL LUCAS */
 .contenu {
     width: 920px;
     max-width: 92%;
@@ -74,13 +72,7 @@ header h2:hover {
     display: flex;
     align-items: flex-end;
     padding: 40px 0 24px;
-    background-image: linear-gradient(
-        to top,
-        #141414 0%,
-        rgba(20, 20, 20, 0.85) 15%,
-        rgba(20, 20, 20, 0.35) 35%,
-        rgba(20, 20, 20, 0.35) 100%
-    ), url("images/accueil-banniere.png");
+    background-image: linear-gradient(to top, #141414, rgba(20, 20, 20, 0.4)), url("images/accueil-banniere.png");
     background-size: contain;
     background-position: top center;
     background-repeat: no-repeat;
@@ -286,9 +278,7 @@ footer p {
     color: #999999;
 }
 
-/* =========================================================
-   2. PAGE AVIS (page_avis.html)
-   ========================================================= */
+/* PAGE AVIS LELIO */
 body.page-avis {
     background-color: #121212;
 }
@@ -478,12 +468,10 @@ body.page-avis {
     }
 }
 
-/* =========================================================
-   3. TOUTES LES SAISONS (toutesaisons.html)
-   ========================================================= */
+/* TOUTES LES SAISONS DIMITRI */
 .liste-saisons {
     width: 920px;
-    max-width: calc(100% - 48px);
+    max-width: 92%;
     margin: 32px auto 80px;
 }
 
@@ -511,7 +499,7 @@ body.page-avis {
 
 .liste-saisons article > img {
     display: block;
-    flex: 0 0 153px;
+    flex-shrink: 0;
     width: 153px;
     height: 230px;
     object-fit: cover;
@@ -578,9 +566,7 @@ body.page-avis {
     border-color: #383838;
 }
 
-/* =========================================================
-   4. SAISONS DÉTAILLÉES (saison_1.html à saison_5.html)
-   ========================================================= */
+/* SAISONS DÉTAILLÉES SEB */
 main#saison-detail {
     width: 84%;
     max-width: 1140px;
@@ -597,7 +583,7 @@ main#saison-detail .season-info {
 
 main#saison-detail .poster {
     display: block;
-    flex: 0 0 25%;
+    flex-shrink: 0;
     width: 25%;
     aspect-ratio: 2 / 3;
     object-fit: cover;
@@ -679,10 +665,6 @@ main#saison-detail .button-primary:hover {
 
 main#saison-detail .content-section {
     margin-top: 38px;
-}
-
-main#saison-detail .content-section + .content-section {
-    margin-top: 32px;
 }
 
 main#saison-detail .content-section h2 {
